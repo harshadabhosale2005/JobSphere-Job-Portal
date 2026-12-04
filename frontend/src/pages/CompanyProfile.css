@@ -1,0 +1,104 @@
+
+.company-profile-page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  background: #f7f5ff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.company-profile-card {
+  width: 100%;
+  max-width: 750px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(70, 45, 130, 0.10);
+}
+
+.company-profile-card h2 {
+  color: #5125a8;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.company-profile-card > p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.company-profile-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.company-profile-card label {
+  color: #333;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.company-profile-card input,
+.company-profile-card textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #ddd5f2;
+  border-radius: 9px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.company-profile-card input:focus,
+.company-profile-card textarea:focus {
+  border-color: #7542d8;
+  box-shadow: 0 0 0 3px rgba(117, 66, 216, 0.12);
+}
+
+.company-profile-card textarea {
+  resize: vertical;
+}
+
+.company-profile-card button {
+  margin-top: 18px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #7542d8, #5125a8);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.company-profile-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(81, 37, 168, 0.25);
+}
+
+.profile-message {
+  padding: 12px;
+  margin-bottom: 20px;
+  background: #f0ebff;
+  color: #5125a8;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .company-profile-page {
+    padding: 25px 12px;
+  }
+
+  .company-profile-card {
+    padding: 25px 18px;
+  }
+
+  .company-profile-card h2 {
+    font-size: 24px;
+  }
+}

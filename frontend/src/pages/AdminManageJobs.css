@@ -1,0 +1,73 @@
+
+.admin-manage-jobs-page {
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #f7f5ff;
+}
+
+.admin-manage-jobs-header {
+  margin-bottom: 30px;
+}
+
+.admin-manage-jobs-header h2 {
+  color: #5125a8;
+  font-size: 30px;
+  margin-top: 20px;
+}
+
+.admin-manage-jobs-header p {
+  color: #666;
+}
+
+.admin-manage-jobs-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.admin-manage-job-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(81, 37, 168, 0.08);
+}
+
+.admin-manage-job-card h3 {
+  color: #5125a8;
+  margin-bottom: 15px;
+}
+
+.admin-manage-job-card p {
+  color: #444;
+  margin: 10px 0;
+}
+
+.admin-job-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.admin-job-actions button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 7px;
+  background: #5125a8;
+  color: white;
+  cursor: pointer;
+}
+
+.admin-job-actions button:last-child {
+  background: #dc3545;
+}
+
+.admin-job-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .admin-manage-jobs-list {
+    grid-template-columns: 1fr;
+  }
+}

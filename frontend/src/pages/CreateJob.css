@@ -1,0 +1,110 @@
+
+.create-job-page {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: #f7f5ff;
+  display: flex;
+  justify-content: center;
+}
+
+.create-job-card {
+  width: 100%;
+  max-width: 850px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(70, 45, 130, 0.10);
+}
+
+.create-job-card h2 {
+  color: #5125a8;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.create-job-card > p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.create-job-card form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 22px;
+}
+
+.create-job-card label {
+  color: #333;
+  font-weight: 600;
+  align-self: end;
+}
+
+.create-job-card input,
+.create-job-card textarea,
+.create-job-card select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #ddd5f2;
+  border-radius: 9px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.create-job-card input:focus,
+.create-job-card textarea:focus,
+.create-job-card select:focus {
+  border-color: #7542d8;
+  box-shadow: 0 0 0 3px rgba(117, 66, 216, 0.12);
+}
+
+.create-job-card textarea {
+  resize: vertical;
+}
+
+.create-job-card button {
+  grid-column: 1 / -1;
+  margin-top: 15px;
+  padding: 15px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #7542d8, #5125a8);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.create-job-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(81, 37, 168, 0.25);
+}
+
+.job-message {
+  padding: 12px;
+  margin-bottom: 20px;
+  background: #f0ebff;
+  color: #5125a8;
+  border-radius: 8px;
+}
+
+@media (max-width: 650px) {
+  .create-job-page {
+    padding: 25px 12px;
+  }
+
+  .create-job-card {
+    padding: 25px 18px;
+  }
+
+  .create-job-card form {
+    grid-template-columns: 1fr;
+  }
+
+  .create-job-card button {
+    grid-column: 1;
+  }
+}

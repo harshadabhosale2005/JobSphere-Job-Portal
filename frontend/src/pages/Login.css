@@ -1,0 +1,183 @@
+
+.login-page {
+  min-height: 80vh;
+  padding: 55px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f7f2ff, #ffffff);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 40px;
+  background: white;
+  border: 1px solid #eee6f8;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(79, 39, 130, 0.10);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0e7ff;
+  color: #7138c9;
+  border-radius: 17px;
+}
+
+.login-header h2 {
+  color: #292238;
+  font-size: 27px;
+}
+
+.login-header p {
+  margin-top: 10px;
+  color: #827b8c;
+  font-size: 13px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-form > label {
+  margin-top: 8px;
+  color: #393044;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.login-form select,
+.login-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e7dff0;
+  border-radius: 9px;
+  background: #fff;
+  color: #8545d6;
+}
+
+.login-form select {
+  color: #393044;
+  outline: none;
+}
+
+.login-input:focus-within,
+.login-form select:focus {
+  border-color: #8545d6;
+}
+
+.login-input input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  color: #292238;
+}
+
+.password-toggle {
+  display: flex;
+  border: none;
+  background: transparent;
+  color: #827b8c;
+  cursor: pointer;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  font-size: 12px;
+}
+
+.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #716b7e;
+}
+
+.login-options a,
+.login-footer a {
+  color: #8545d6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-submit {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #7138c9, #a45de5);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(113, 56, 201, 0.2);
+}
+
+.login-footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #827b8c;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px 20px;
+  }
+}
+.jobs-search-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #7138c9, #a45de5);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.jobs-search-button:hover {
+  background: #5422a5;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 750px) {
+  .jobs-search-button {
+    width: 100%;
+  }
+}

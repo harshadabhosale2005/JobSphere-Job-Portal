@@ -1,0 +1,245 @@
+
+.category-page {
+  min-height: 100vh;
+  padding: 45px 6%;
+  background: #f7f5ff;
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.category-header h2 {
+  color: #5125a8;
+  font-size: 29px;
+  margin-bottom: 8px;
+}
+
+.category-header p {
+  color: #777;
+  font-size: 14px;
+}
+
+.category-count {
+  padding: 12px 18px;
+  background: #eee7ff;
+  color: #5125a8;
+  border-radius: 9px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.category-content {
+  display: grid;
+  grid-template-columns: 0.85fr 1.5fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.category-form-card,
+.category-list-card {
+  background: white;
+  padding: 27px;
+  border-radius: 15px;
+  border: 1px solid #eee8fa;
+  box-shadow: 0 5px 20px rgba(70, 45, 130, 0.07);
+}
+
+.category-form-card h3,
+.category-list-card h3 {
+  color: #5125a8;
+  font-size: 20px;
+  margin-bottom: 23px;
+}
+
+.category-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.category-form-card label {
+  color: #51466b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.category-form-card input,
+.category-form-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e2d9f2;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  color: #444;
+}
+
+.category-form-card input:focus,
+.category-form-card textarea:focus {
+  border-color: #7542d8;
+  box-shadow: 0 0 0 3px rgba(117, 66, 216, 0.1);
+}
+
+.category-form-card textarea {
+  resize: vertical;
+}
+
+.category-submit-btn,
+.category-cancel-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-submit-btn {
+  margin-top: 10px;
+  background: linear-gradient(135deg, #7542d8, #5125a8);
+  color: white;
+}
+
+.category-submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(81, 37, 168, 0.2);
+}
+
+.category-cancel-btn {
+  background: #eeeaf5;
+  color: #51466b;
+}
+
+.category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.category-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  border: 1px solid #eee8fa;
+  border-radius: 11px;
+  background: #fcfbff;
+  transition: 0.3s;
+}
+
+.category-item:hover {
+  border-color: #cbb8ed;
+  transform: translateY(-2px);
+}
+
+.category-info h4 {
+  color: #35205f;
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.category-info p {
+  color: #888;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.category-actions {
+  display: flex;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+.category-edit-btn,
+.category-delete-btn {
+  width: 37px;
+  height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-edit-btn {
+  background: #eee7ff;
+  color: #5125a8;
+}
+
+.category-edit-btn:hover {
+  background: #5125a8;
+  color: white;
+}
+
+.category-delete-btn {
+  background: #ffe8e8;
+  color: #c03939;
+}
+
+.category-delete-btn:hover {
+  background: #c03939;
+  color: white;
+}
+
+.category-success {
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  color: #168044;
+  background: #e4f7eb;
+  border-radius: 8px;
+}
+
+.category-error {
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  color: #c03939;
+  background: #ffe8e8;
+  border-radius: 8px;
+}
+
+.category-empty {
+  padding: 25px;
+  text-align: center;
+  color: #888;
+}
+
+@media (max-width: 850px) {
+  .category-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .category-page {
+    padding: 25px 15px;
+  }
+
+  .category-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .category-form-card,
+  .category-list-card {
+    padding: 20px;
+  }
+
+  .category-item {
+    align-items: flex-start;
+  }
+}

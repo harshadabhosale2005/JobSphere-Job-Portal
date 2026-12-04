@@ -1,0 +1,87 @@
+
+.navbar {
+  width: 100%;
+  min-height: 80px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  box-shadow: 0 3px 20px rgba(45, 20, 80, 0.07);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #5422a5;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.logo-highlight {
+  color: #9b5de5;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #464052;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #8545d6;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.login-btn,
+.signup-btn {
+  padding: 11px 22px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  transition: 0.3s;
+}
+
+.login-btn {
+  background: transparent;
+  color: #642bb5;
+  border: 1px solid #d8c5f5;
+}
+
+.login-btn:hover {
+  background: #f5efff;
+}
+
+.signup-btn {
+  background: linear-gradient(135deg, #7138c9, #a45de5);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 12px rgba(113, 56, 201, 0.2);
+}
+
+.signup-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 17px rgba(113, 56, 201, 0.3);
+}

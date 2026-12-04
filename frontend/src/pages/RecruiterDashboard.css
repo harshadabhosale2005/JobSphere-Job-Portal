@@ -1,0 +1,134 @@
+
+.recruiter-dashboard {
+  min-height: 80vh;
+  padding: 40px;
+  background: #f7f5ff;
+}
+
+.recruiter-dashboard h2 {
+  color: #5426a8;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.recruiter-dashboard > p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-bottom: 40px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  border-left: 5px solid #7041c7;
+}
+
+.dashboard-card h3 {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.dashboard-card h2 {
+  color: #5426a8;
+  font-size: 32px;
+}
+
+.recruiter-dashboard > h3 {
+  color: #5426a8;
+  margin-bottom: 18px;
+}
+
+.applicants-table {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  overflow-x: auto;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.applicants-table table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+}
+
+.applicants-table th {
+  background: #7041c7;
+  color: white;
+  padding: 15px;
+  text-align: left;
+}
+
+.applicants-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #444;
+}
+
+.applicants-table tr:hover {
+  background: #f8f5ff;
+}
+
+@media (max-width: 900px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .recruiter-dashboard {
+    padding: 20px 12px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.view-applicants-action {
+  display: flex;
+  justify-content: flex-end;
+  margin: 15px 0 20px;
+}
+
+.view-applicants-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #7542d8, #5125a8);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.view-applicants-btn:hover {
+  background: #3e1b85;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(81, 37, 168, 0.2);
+}
+
+.view-applicants-action {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.view-applicants-btn {
+  display: inline-block;
+  padding: 12px 22px;
+  text-decoration: none;
+  border-radius: 8px;
+}

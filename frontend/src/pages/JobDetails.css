@@ -1,0 +1,63 @@
+.job-details-page {
+  min-height: 80vh;
+  padding: 50px 8%;
+  background: #f7f5ff;
+}
+
+.job-details-card {
+  max-width: 750px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.job-details-card h2 {
+  color: #5125a8;
+  margin: 15px 0;
+}
+
+.job-details-card h3 {
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.job-details-card p {
+  margin: 15px 0;
+  color: #555;
+}
+
+.back-to-jobs-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 11px 22px;
+  background: #5125a8;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.back-to-jobs-btn:hover {
+  background: #351575;
+}
+
+.apply-job-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 13px 30px;
+  background: #5125a8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.apply-job-btn:hover {
+  background: #3e1988;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,305 @@
+
+.admin-dashboard {
+  min-height: 100vh;
+  padding: 45px 6%;
+  background: #f7f5ff;
+}
+
+.admin-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.admin-dashboard-header h2 {
+  color: #5125a8;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.admin-dashboard-header p {
+  color: #777;
+  font-size: 15px;
+}
+
+.admin-welcome {
+  background: #eee7ff;
+  color: #5125a8;
+  padding: 12px 18px;
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.admin-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #eee8fa;
+  box-shadow: 0 5px 20px rgba(70, 45, 130, 0.07);
+  transition: 0.3s;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 25px rgba(70, 45, 130, 0.12);
+}
+
+.admin-stat-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  flex-shrink: 0;
+}
+
+.admin-stat-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.admin-stat-icon.users {
+  background: #eee7ff;
+  color: #7542d8;
+}
+
+.admin-stat-icon.seekers {
+  background: #e4f7eb;
+  color: #168044;
+}
+
+.admin-stat-icon.recruiters {
+  background: #e5f1ff;
+  color: #2874c8;
+}
+
+.admin-stat-icon.jobs {
+  background: #fff0df;
+  color: #d17a19;
+}
+
+.admin-stat-icon.pending {
+  background: #fff3d9;
+  color: #a66a00;
+}
+
+.admin-stat-card p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.admin-stat-card h3 {
+  color: #35205f;
+  font-size: 27px;
+}
+
+.admin-dashboard-content {
+  margin-top: 30px;
+}
+
+.admin-content-card {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  border: 1px solid #eee8fa;
+  box-shadow: 0 5px 20px rgba(70, 45, 130, 0.06);
+}
+
+.admin-content-card h3 {
+  color: #5125a8;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.admin-content-card p {
+  color: #777;
+  line-height: 1.7;
+}
+
+.admin-loading,
+.admin-error {
+  padding: 50px 20px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.admin-loading {
+  color: #5125a8;
+}
+
+.admin-error {
+  color: #c03939;
+}
+
+@media (max-width: 850px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .admin-dashboard {
+    padding: 25px 15px;
+  }
+
+  .admin-dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-stat-card {
+    padding: 20px;
+  }
+}
+
+
+
+.admin-recent-jobs {
+  margin-top: 30px;
+  padding: 28px;
+  background: white;
+  border: 1px solid #eee8fa;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(70, 45, 130, 0.06);
+}
+
+.admin-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.admin-section-header h3 {
+  color: #5125a8;
+  font-size: 21px;
+}
+
+.admin-section-header span {
+  color: #777;
+  font-size: 13px;
+}
+
+.admin-jobs-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-jobs-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.admin-jobs-table th {
+  padding: 15px;
+  text-align: left;
+  background: #f7f3ff;
+  color: #5125a8;
+  font-size: 13px;
+}
+
+.admin-jobs-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #eeeaf5;
+  color: #555;
+  font-size: 14px;
+}
+
+.admin-jobs-table tr:hover td {
+  background: #fcfaff;
+}
+
+.admin-job-status {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #eee7ff;
+  color: #5125a8;
+}
+
+.admin-job-status.approved {
+  background: #e4f7eb;
+  color: #168044;
+}
+
+.admin-job-status.pending {
+  background: #fff3d9;
+  color: #a66a00;
+}
+
+.admin-job-status.rejected {
+  background: #ffe8e8;
+  color: #c03939;
+}
+
+.admin-no-jobs {
+  padding: 25px;
+  text-align: center;
+  color: #888;
+}
+
+@media (max-width: 550px) {
+  .admin-recent-jobs {
+    padding: 18px;
+  }
+
+  .admin-section-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.admin-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.admin-action-buttons button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #7542d8, #5125a8);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.admin-action-buttons button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(81, 37, 168, 0.2);
+}
+
+@media (max-width: 500px) {
+  .admin-action-buttons {
+    flex-direction: column;
+  }
+
+  .admin-action-buttons button {
+    width: 100%;
+  }
+}

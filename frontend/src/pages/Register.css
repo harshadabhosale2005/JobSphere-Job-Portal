@@ -1,0 +1,149 @@
+
+.register-page {
+  min-height: 80vh;
+  padding: 55px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f7f2ff, #ffffff);
+}
+
+.register-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 38px;
+  background: white;
+  border: 1px solid #eee6f8;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(79, 39, 130, 0.10);
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.register-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  background: #f0e7ff;
+  color: #7138c9;
+}
+
+.register-header h2 {
+  color: #292238;
+  font-size: 26px;
+}
+
+.register-header p {
+  margin-top: 9px;
+  color: #827b8c;
+  font-size: 13px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.register-form > label {
+  margin-top: 7px;
+  color: #393044;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.register-form select,
+.register-input {
+  width: 100%;
+  min-height: 47px;
+  padding: 0 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e7dff0;
+  border-radius: 9px;
+  background: white;
+  color: #8545d6;
+}
+
+.register-form select {
+  color: #393044;
+  outline: none;
+}
+
+.register-input:focus-within,
+.register-form select:focus {
+  border-color: #8545d6;
+}
+
+.register-input input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  color: #292238;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.register-password-toggle {
+  display: flex;
+  border: none;
+  background: transparent;
+  color: #827b8c;
+  cursor: pointer;
+}
+
+.register-form .terms-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  color: #716b7e;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.register-submit {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #7138c9, #a45de5);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(113, 56, 201, 0.2);
+}
+
+.register-footer {
+  margin-top: 23px;
+  text-align: center;
+  color: #827b8c;
+  font-size: 13px;
+}
+
+.register-footer a {
+  color: #8545d6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 27px 20px;
+  }
+}
