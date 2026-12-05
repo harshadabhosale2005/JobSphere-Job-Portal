@@ -11,6 +11,7 @@ function CompanyProfile() {
     website: "",
   });
 
+  const [isProfileCreated, setIsProfileCreated] = useState(false);
   const [loading, setLoading] = useState(true);
   const [message, setMessage] = useState("");
 
@@ -19,8 +20,13 @@ function CompanyProfile() {
       try {
         const response = await API.get("accounts/company-profile/");
         setProfile(response.data);
+        setIsProfileCreated(true);
       } catch (error) {
-        console.log("Company Profile:", error.response?.data);
+        if (error.response?.status === 404) {
+          setIsProfileCreated(false);
+        } else {
+          console.log("Company Profile Error:", error.response?.data);
+        }
       } finally {
         setLoading(false);
       }
@@ -30,18 +36,34 @@ function CompanyProfile() {
   }, []);
 
   const handleChange = (e) => {
-    setProfile({ ...profile, [e.target.name]: e.target.value });
+    setProfile({
+      ...profile,
+      [e.target.name]: e.target.value,
+    });
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setMessage("");
 
     try {
-      await API.put("accounts/company-profile/", profile);
-      setMessage("Company profile updated successfully!");
+      if (isProfileCreated) {
+        await API.put("accounts/company-profile/", profile);
+        setMessage("Company profile updated successfully!");
+      } else {
+        await API.post("accounts/company-profile/", profile);
+        setIsProfileCreated(true);
+        setMessage("Company profile created successfully!");
+      }
     } catch (error) {
-      setMessage("Unable to update company profile.");
-      console.log(error.response?.data);
+      console.log("Company Profile Save Error:", error.response?.data);
+
+      const errorData = error.response?.data;
+      setMessage(
+        errorData?.message ||
+        JSON.stringify(errorData) ||
+        "Unable to save company profile."
+      );
     }
   };
 
@@ -93,7 +115,9 @@ function CompanyProfile() {
             placeholder="https://example.com"
           />
 
-          <button type="submit">Save Changes</button>
+          <button type="submit">
+            {isProfileCreated ? "Update Profile" : "Create Profile"}
+          </button>
         </form>
       </div>
     </div>

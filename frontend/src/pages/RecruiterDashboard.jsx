@@ -62,6 +62,9 @@ function RecruiterDashboard() {
   <Link to="/create-job" className="view-applicants-btn">
     Create Job
   </Link>
+  <Link to="/company-profile" className="view-applicants-btn">
+  Create Company Profile
+</Link>
 
   <Link to="/manage-jobs" className="view-applicants-btn">
     Manage Jobs

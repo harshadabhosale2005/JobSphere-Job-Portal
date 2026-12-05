@@ -19,19 +19,40 @@ function CreateJob() {
 
   const [message, setMessage] = useState("");
   const [categories, setCategories] = useState([]);
+  const [companyName, setCompanyName] = useState("");
+  const [loadingCompany, setLoadingCompany] = useState(true);
 
-useEffect(() => {
-  const fetchCategories = async () => {
-    try {
-      const response = await API.get("accounts/admin/categories/");
-      setCategories(response.data);
-    } catch (error) {
-      console.log("Category Fetch Error:", error.response?.data);
-    }
-  };
+  // Fetch Categories
+  useEffect(() => {
+    const fetchCategories = async () => {
+      try {
+        const response = await API.get("accounts/admin/categories/");
+        setCategories(
+          Array.isArray(response.data) ? response.data : []
+        );
+      } catch (error) {
+        console.log("Category Fetch Error:", error.response?.data);
+      }
+    };
 
-  fetchCategories();
-}, []);
+    fetchCategories();
+  }, []);
+
+  // Fetch Company Name
+  useEffect(() => {
+    const fetchCompany = async () => {
+      try {
+        const response = await API.get("accounts/company-profile/");
+        setCompanyName(response.data.company_name || "");
+      } catch (error) {
+        console.log("Company Fetch Error:", error.response?.data);
+      } finally {
+        setLoadingCompany(false);
+      }
+    };
+
+    fetchCompany();
+  }, []);
 
   const handleChange = (e) => {
     setFormData({
@@ -42,6 +63,7 @@ useEffect(() => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setMessage("");
 
     try {
       await API.post("accounts/jobs/", {
@@ -66,10 +88,15 @@ useEffect(() => {
     } catch (error) {
       console.log("Create Job Error:", error.response?.data);
       setMessage(
-        error.response?.data?.message || "Unable to post job. Please check the details."
+        error.response?.data?.message ||
+        "Unable to post job. Please check the details."
       );
     }
   };
+
+  if (loadingCompany) {
+    return <h3>Loading Company Profile...</h3>;
+  }
 
   return (
     <div className="create-job-page">
@@ -80,6 +107,15 @@ useEffect(() => {
         {message && <div className="job-message">{message}</div>}
 
         <form onSubmit={handleSubmit}>
+          <label>Company Name</label>
+          <input
+            type="text"
+            value={companyName}
+            readOnly
+            placeholder="Complete your Company Profile first"
+            required
+          />
+
           <label>Job Title</label>
           <input
             type="text"
@@ -100,21 +136,20 @@ useEffect(() => {
             required
           />
 
-         <label>Category</label>
-<select
-  name="category"
-  value={formData.category}
-  onChange={handleChange}
-  required
->
-  <option value="">Select Job Category</option>
-
-  {categories.map((category) => (
-    <option key={category.id} value={category.name}>
-      {category.name}
-    </option>
-  ))}
-</select>
+          <label>Category</label>
+          <select
+            name="category"
+            value={formData.category}
+            onChange={handleChange}
+            required
+          >
+            <option value="">Select Job Category</option>
+            {categories.map((category) => (
+              <option key={category.id} value={category.name}>
+                {category.name}
+              </option>
+            ))}
+          </select>
 
           <label>Required Skills</label>
           <input
